@@ -1,8 +1,8 @@
 <?php
 /**
  * Plugin Name: Lumen Dental enhancements
- * Description: Friendly initial portraits for team members who have no photo yet, and no footer social icons that lead nowhere. Built by Taje Thomas.
- * Version: 1.0.0
+ * Description: Readable studio-day chips and footer note, star ratings that screen readers announce, initials portraits for team members with no photo yet, and no footer social icons that lead nowhere. Built by Taje Thomas.
+ * Version: 1.1.0
  * Author: Taje Thomas
  */
 if (!defined('ABSPATH')) { exit; }
@@ -29,6 +29,8 @@ function lumen_portrait($name, $big = false) {
 }
 function lumen_fix_html($html) {
   if (stripos($html, '<html') === false) { return $html; }
+  // Review stars: give the star row an image role so its "5 out of 5" label is read out.
+  $html = str_replace('<div class="lum-review__stars" aria-label=', '<div class="lum-review__stars" role="img" aria-label=', $html);
   // Card: empty image link followed by the name heading.
   $html = preg_replace_callback('#(<a class="lum-member__img"[^>]*>)<span class="cw-noimg"></span>(</a><div class="lum-member__body"><h3 class="lum-member__name"><a [^>]*>)([^<]+)#', function ($m) {
     return $m[1] . lumen_portrait($m[3]) . $m[2] . $m[3];
@@ -48,6 +50,7 @@ add_action('wp_head', function () {
     . '.lum-portrait{display:grid;place-items:center;width:100%;aspect-ratio:4/4.3;background:linear-gradient(145deg,#eaf6f2 0%,#cfeae2 55%,#a9d9cc 100%);color:#0a5650;font-family:var(--wp--preset--font-family--display,inherit);font-weight:700;font-size:clamp(2.6rem,7vw,3.6rem);letter-spacing:.04em;transition:transform .6s}'
     . '.lum-member:hover .lum-portrait{transform:scale(1.04)}'
     . '.lum-portrait--big{aspect-ratio:4/4.6;border-radius:160px 160px var(--cw-radius-lg,22px) var(--cw-radius-lg,22px);font-size:clamp(3.4rem,9vw,5rem)}'
+    . '.lum-days-chips li{color:#5c706d}.lum-days-chips li.is-in{color:var(--c-teal-dark,#0a5650)}.cw-concept{opacity:1}'
     . '@media (max-width:781px){.lum-portrait--big{aspect-ratio:4/3.4;border-radius:120px 120px var(--cw-radius-lg,22px) var(--cw-radius-lg,22px)}}'
     . '</style>';
 }, 30);
