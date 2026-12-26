@@ -1,5 +1,7 @@
 # Lumen Dental
 
+![CI](https://github.com/Taje-P-A-Thomas/lumen-dental-wordpress/actions/workflows/ci.yml/badge.svg)
+
 WordPress theme code for the Lumen Dental site.
 
 ## Contents
