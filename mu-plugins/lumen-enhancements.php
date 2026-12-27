@@ -4,6 +4,8 @@
  * Description: Readable studio-day chips and footer note, star ratings that screen readers announce, initials portraits for team members with no photo yet, and no footer social icons that lead nowhere. Built by Taje Thomas.
  * Version: 1.1.0
  * Author: Taje Thomas
+ * License: GPL-2.0-or-later
+ * License URI: https://www.gnu.org/licenses/gpl-2.0.html
  */
 if ( ! defined( 'ABSPATH' ) ) {
 	exit;
