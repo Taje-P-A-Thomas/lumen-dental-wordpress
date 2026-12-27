@@ -32,7 +32,18 @@
 <!-- /wp:column -->
 
 <!-- wp:column {"verticalAlignment":"center","width":"48%","className":"lum-hero__media"} -->
-<div class="wp-block-column is-vertically-aligned-center lum-hero__media" style="flex-basis:48%"><?php echo cw_image_block( 'hero', 'A bright treatment room with a view of the sea', array( 'class' => 'lum-hero__img', 'size' => 'large', 'align' => '' ) ); ?>
+<div class="wp-block-column is-vertically-aligned-center lum-hero__media" style="flex-basis:48%">
+<?php
+echo cw_image_block(
+	'hero',
+	'A bright treatment room with a view of the sea',
+	array(
+		'class' => 'lum-hero__img',
+		'size'  => 'large',
+		'align' => '',
+	)
+);
+?>
 
 <!-- wp:paragraph {"className":"lum-hero__badge"} -->
 <p class="lum-hero__badge"><strong>4.9</strong> from 380 patient reviews</p>

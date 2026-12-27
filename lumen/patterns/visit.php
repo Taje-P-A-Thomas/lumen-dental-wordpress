@@ -8,7 +8,19 @@
 <!-- wp:group {"align":"full","className":"section section--alt","layout":{"type":"constrained"}} -->
 <div class="wp-block-group alignfull section section--alt"><!-- wp:columns {"verticalAlignment":"center","align":"wide"} -->
 <div class="wp-block-columns are-vertically-aligned-center alignwide"><!-- wp:column {"verticalAlignment":"center"} -->
-<div class="wp-block-column is-vertically-aligned-center"><?php echo cw_image_block( 'reception', 'The Lumen reception with plants and a curved desk', array( 'class' => 'rounded', 'size' => 'large', 'align' => '' ) ); ?></div>
+<div class="wp-block-column is-vertically-aligned-center">
+<?php
+echo cw_image_block(
+	'reception',
+	'The Lumen reception with plants and a curved desk',
+	array(
+		'class' => 'rounded',
+		'size'  => 'large',
+		'align' => '',
+	)
+);
+?>
+</div>
 <!-- /wp:column -->
 
 <!-- wp:column {"verticalAlignment":"center","width":"44%"} -->

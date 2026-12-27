@@ -38,7 +38,18 @@
 
 <!-- wp:lum/business-info {"show":"hours"} /-->
 
-<?php echo cw_image_block( 'reception', 'The Lumen reception with plants and a curved desk', array( 'class' => 'rounded', 'size' => 'large', 'align' => '' ) ); ?></div>
+<?php
+echo cw_image_block(
+	'reception',
+	'The Lumen reception with plants and a curved desk',
+	array(
+		'class' => 'rounded',
+		'size'  => 'large',
+		'align' => '',
+	)
+);
+?>
+</div>
 <!-- /wp:column -->
 
 <!-- wp:column {"className":"panel"} -->
