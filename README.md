@@ -17,6 +17,9 @@ Built by Taje Thomas.
 - A team section with each dentist's qualifications, languages and days in the studio (initials portrait for anyone without a photo)
 - An appointments inbox: Booked, Confirmed, Seen, Did not come, Cancelled; a cancel frees the time again
 - A before and after slider, price list, reviews, a diary on the dashboard and clinic structured data
+- A status check: every booking, order or message gets a reference (for example LUM-128) in its thank-you message and email, and visitors enter it with their email under the contact form to see where it stands
+- An "at a glance" dashboard widget: for every list, how many are waiting, how many came in this week and in all
+- Colours that mean the same thing everywhere: one main action colour for buttons, green for confirmed or done, amber for waiting, grey for closed, and red only for errors (all at WCAG AA contrast)
 
 ## Stack
 
@@ -43,6 +46,8 @@ lumen/                      the Lumen Dental Studio block theme
       fields.php             custom fields on posts
       blocks.php             dynamic blocks
       inbox.php, forms.php   working forms: dashboard inbox, REST endpoint, spam traps
+      status-check.php       references and the visitor status check (POST /wp-json/<prefix>/v1/check)
+      dashboard.php          the "at a glance" dashboard widget
       media.php, icons.php, helpers.php, seo.php
     content.php              the demo content built on activation
   templates/, parts/         block templates and template parts

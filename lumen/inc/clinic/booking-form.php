@@ -138,6 +138,7 @@ cw_register_form(
 		'label'     => 'Appointments',
 		'singular'  => 'Appointment',
 		'icon'      => 'dashicons-calendar-alt',
+		'tones'     => array( 'new' => 'success' ), // A new booking already holds its time.
 		'statuses'  => array(
 			'new'       => 'Booked',
 			'confirmed' => 'Confirmed',

@@ -64,8 +64,8 @@ h1 em::after { content: ""; position: absolute; left: 0; right: 0; bottom: .06em
 .wp-block-button__link:active { transform: translateY(1px); }
 .wp-block-button.is-style-outline > .wp-block-button__link { background: transparent; color: var(--c-teal-dark); border: 1.5px solid var(--c-teal); }
 .wp-block-button.is-style-outline > .wp-block-button__link:hover { background: var(--c-teal); color: #fff; }
-.wp-block-button.is-style-coral > .wp-block-button__link { background: var(--c-coral); color: var(--c-deep); }
-.wp-block-button.is-style-coral > .wp-block-button__link:hover { background: #ff9e85; }
+.wp-block-button.is-style-coral > .wp-block-button__link { background: #8fe0cc; color: var(--c-deep); }
+.wp-block-button.is-style-coral > .wp-block-button__link:hover { background: #b3eadc; }
 .wp-block-button.is-style-outline-light > .wp-block-button__link { background: transparent; color: #fff; border: 1.5px solid rgba(255,255,255,.5); }
 .wp-block-button.is-style-outline-light > .wp-block-button__link:hover { border-color: #fff; background: rgba(255,255,255,.08); }
 
@@ -103,7 +103,7 @@ h1 em::after { content: ""; position: absolute; left: 0; right: 0; bottom: .06em
 .lum-hero__img { margin: 0 !important; }
 .lum-hero__img img { width: 100%; aspect-ratio: 4 / 4.4; object-fit: cover; border-radius: 200px 200px var(--cw-radius-lg) var(--cw-radius-lg); box-shadow: 0 40px 80px -40px rgba(13,43,41,.5); }
 .lum-hero__badge { position: absolute; left: -1.4rem; bottom: 2rem; margin: 0; background: #fff; border-radius: 999px; padding: .65rem 1.1rem .65rem 2.6rem; font-size: .9rem; color: var(--cw-muted); box-shadow: 0 18px 40px -20px rgba(13,43,41,.45); }
-.lum-hero__badge::before { content: "★"; position: absolute; left: .7rem; top: 50%; transform: translateY(-50%); display: grid; place-items: center; width: 1.5rem; height: 1.5rem; border-radius: 50%; background: var(--c-coral); color: #fff; font-size: .85rem; }
+.lum-hero__badge::before { content: "★"; position: absolute; left: .7rem; top: 50%; transform: translateY(-50%); display: grid; place-items: center; width: 1.5rem; height: 1.5rem; border-radius: 50%; background: var(--c-coral); color: var(--c-deep); font-size: .85rem; }
 .lum-hero__badge strong { color: var(--c-deep); font-size: 1.05rem; }
 @media (max-width: 781px) { .lum-hero__badge { left: .8rem; bottom: .8rem; } .lum-hero__img img { aspect-ratio: 4 / 3.4; border-radius: 120px 120px var(--cw-radius-lg) var(--cw-radius-lg); } }
 
@@ -308,7 +308,7 @@ h1 em::after { content: ""; position: absolute; left: 0; right: 0; bottom: .06em
 .lum-choice__body, .lum-person__body { display: flex; flex-direction: column; min-width: 0; flex: 1; }
 .lum-choice__body strong, .lum-person__body strong { font-size: .98rem; line-height: 1.3; }
 .lum-choice__body small, .lum-person__body small { color: var(--cw-muted); font-size: .82rem; margin-top: 2px; }
-.lum-choice__body em { font-style: normal; color: #c2410c; font-weight: 700; }
+.lum-choice__body em { font-style: normal; color: var(--cw-success); font-weight: 700; }
 .lum-choice__tick { flex: none; display: grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; border: 1.5px solid var(--cw-line); color: transparent; transition: background .2s, border-color .2s; }
 .lum-choice:has(input:checked) .lum-choice__tick, .lum-person:has(input:checked) .lum-choice__tick { background: var(--c-teal); border-color: var(--c-teal); color: #fff; }
 .lum-people { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: .6rem; }
@@ -343,7 +343,7 @@ h1 em::after { content: ""; position: absolute; left: 0; right: 0; bottom: .06em
 .lum-time input:checked + span { background: var(--c-teal); border-color: var(--c-teal); color: #fff; }
 .lum-time input:focus-visible + span { outline: 2px solid var(--c-teal); outline-offset: 2px; }
 .lum-time input:disabled + span { color: #b3c0be; background: #f6f8f7; text-decoration: line-through; cursor: not-allowed; border-color: #eef2f1; }
-.lum-times__note { padding: 1rem 1.2rem; border-radius: 12px; background: #fff7ed; color: #9a3412; margin: 0; }
+.lum-times__note { padding: 1rem 1.2rem; border-radius: 12px; background: var(--cw-warn-bg); color: var(--cw-warn); margin: 0; }
 .lum-times__note button { font: inherit; font-weight: 700; color: var(--c-teal-dark); background: none; border: 0; padding: 0; text-decoration: underline; cursor: pointer; }
 .lum-times.is-loading { opacity: .45; transition: opacity .2s; }
 .lum-book .cw-form__grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 18px; }
