@@ -112,7 +112,7 @@
 <!-- /wp:group -->
 
 <!-- wp:paragraph {"className":"cw-concept"} -->
-<p class="cw-concept">Concept website by Tajé Thomas. Lumen Dental Studio is a fictional clinic; people, prices and reviews are placeholders.</p>
+<p class="cw-concept">Concept website. Designed and Developed by Tajé Pierre André Thomas. Lumen Dental Studio is a fictional clinic; people, prices and reviews are placeholders.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group -->

@@ -6,7 +6,7 @@ A full WordPress block theme for **Lumen Dental Studio**, a modern dental clinic
 
 **Live site:** https://lumendental.42web.io
 
-Built by Taje Thomas.
+Designed and Developed by Tajé Pierre André Thomas.
 
 ## Screenshots
 
