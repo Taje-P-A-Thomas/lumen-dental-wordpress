@@ -8,6 +8,15 @@ A full WordPress block theme for **Lumen Dental Studio**, a modern dental clinic
 
 Built by Taje Thomas.
 
+## Screenshots
+
+From the live site, January 2027.
+
+| | |
+| --- | --- |
+| ![Home: calm, modern dental care](docs/screenshots/home.jpg)<br>Home: calm, modern dental care | ![Book online: choose a treatment, a dentist and a time](docs/screenshots/book-online.jpg)<br>Book online: choose a treatment, a dentist and a time |
+| ![Contact page with the check-your-status panel](docs/screenshots/status-check.jpg)<br>Contact page with the check-your-status panel | |
+
 ## Features
 
 - A four-step booking: treatment, dentist (or first available), day and time, then contact details
